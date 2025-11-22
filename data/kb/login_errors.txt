@@ -1,0 +1,11 @@
+Title: Fixing Login Errors in Hiver
+
+Users may see login errors such as “Invalid Session” or “Authentication Required”.
+
+Try the following steps:
+- Log out and log back in.
+- Clear browser cache or switch to incognito mode.
+- Confirm the user is active under Admin → Users.
+- Reconnect Gmail/Workspace integration if tokens expired.
+
+If issues continue, check Hiver’s Status Page for outages.

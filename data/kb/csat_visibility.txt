@@ -1,0 +1,13 @@
+Title: Reasons Why CSAT Scores May Not Appear
+
+If CSAT metrics are missing:
+
+1. Confirm CSAT surveys are enabled for the shared mailbox.
+2. Verify the CSAT footer is added to outbound emails.
+3. Ensure no filters are blocking survey responses.
+4. Check for sync delays in the CSAT dashboard.
+
+Common causes:
+- Customer replies routed outside the thread.
+- Surveys disabled by an admin.
+- Temporary analytics sync delays.

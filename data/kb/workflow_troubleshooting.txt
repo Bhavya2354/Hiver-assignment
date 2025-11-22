@@ -1,0 +1,12 @@
+Title: Troubleshooting Workflow Issues
+
+If workflow rules do not trigger:
+
+1. Ensure the rule conditions match real incoming email patterns.
+2. Make sure the rule is active and placed correctly in the rule order.
+3. Check workflow logs under Settings → Workflows → Logs.
+4. See if an earlier rule already changed the email’s status.
+
+Limitations:
+- Workflows do not run on archived threads.
+- Tag-based workflows may delay until tagging completes.

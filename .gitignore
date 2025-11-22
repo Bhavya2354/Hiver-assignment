@@ -1,0 +1,57 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env/
+.env.bak/
+*.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+logs/
+
+# Data files (optional)
+*.json
+*.csv
+*.xlsx
+
+# Model caches
+*.bin
+*.pt
+*.pth
+*.h5
+
+# HuggingFace cache
+~/.cache/huggingface/
+huggingface/
+
+# Sentence-Transformers cache
+~/.cache/torch/
+~/.cache/
+
+# Build artifacts
+build/
+dist/
+*.egg-info
+
+# KB articles (if sensitive; keep if needed)
+data/kb_backup/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE Files
+.vscode/
+.idea/
+
+# Temporary
+tmp/
+cache/

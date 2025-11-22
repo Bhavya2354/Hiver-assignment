@@ -1,0 +1,12 @@
+Title: How to Fix Notification Delays
+
+Delayed notifications (5–10 minutes) usually occur due to:
+
+- Browser notification permissions blocked.
+- Chrome background tab throttling.
+- Rate limits during busy hours.
+
+Fixes:
+- Keep the main Hiver dashboard active.
+- Enable OS-level browser notifications.
+- Refresh tokens under Settings → Integrations.

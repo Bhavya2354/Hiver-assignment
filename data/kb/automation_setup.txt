@@ -1,0 +1,14 @@
+Title: Setting Up Automation Rules in Hiver
+
+Hiver lets teams reduce manual work by automating mailbox actions.
+To configure an automation rule:
+
+1. Navigate to Settings → Automations.
+2. Click “Create Rule”.
+3. Add one or more conditions such as subject keywords, email attributes, SLA status, etc.
+4. Select the actions (assign, update status, tag email, send reply).
+5. Save and activate the automation.
+
+Notes:
+- Automations do not trigger on manually forwarded conversations.
+- During heavy load, rule execution may take up to 2–3 minutes.
